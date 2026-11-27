@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish — BMW Market</title>
+    <script>
+        if (localStorage.getItem("bmw_market_user") === "muhammaddiyor@gmail.com") {
+            location.replace("./index.html");
+        }
+    </script>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="login-page">
+    <main class="login-wrap">
+        <form class="login-card" id="loginForm">
+            <div class="logo">
+                <span class="logo__mark">B</span>
+                <span>BMW Market</span>
+            </div>
+            <h1>Hisobga kirish</h1>
+            <p class="login-sub">Saytni ko‘rish uchun email va parol kiriting</p>
+            <label>
+                Email
+                <input type="email" id="email" placeholder="email@gmail.com" required autocomplete="username">
+            </label>
+            <label>
+                Parol
+                <input type="password" id="password" placeholder="Parol" required autocomplete="current-password">
+            </label>
+            <p class="login-error" id="loginError" hidden></p>
+            <button class="buy" type="submit">Kirish</button>
+        </form>
+    </main>
+    <script src="./login.js"></script>
+</body>
+</html>
